@@ -45,10 +45,10 @@ export const Research: React.FC = () => {
           🧬 Research Portfolio
         </div>
         <h1 className="text-3xl md:text-4.5xl font-extrabold font-space text-[#061C33]">
-          Plant Pathology & Molecular Diagnostics Labs
+          Translational Cardiovascular Biology and Precision Health
         </h1>
         <p className="text-gray-600 text-sm leading-relaxed max-w-4xl font-sans">
-          We combine mycology protocols with advanced molecular screening techniques to build rapid, on-field diagnostics for crop-destroying fungi. Our team collaborates with agricultural extensions to implement early disease warning systems.
+          The research program integrates molecular biology, clinical cardiology, and public health to understand disease mechanisms in diabetes, vascular inflammation, maternal cardiometabolic risk, and inherited cardiac disorders. The lab uses high-throughput omics and functional studies to translate findings into biomarkers and intervention strategies.
         </p>
       </motion.section>
 
@@ -97,17 +97,17 @@ export const Research: React.FC = () => {
         ))}
       </motion.section>
 
-      {/* Lab biosafety disclaimer */}
+      {/* Research focus banner */}
       <motion.section 
         variants={cardVariants}
-        className="border border-amber-200 bg-amber-50/50 rounded-2xl p-5 text-left flex gap-4 items-start"
+        className="border border-emerald-200 bg-emerald-50/50 rounded-2xl p-5 text-left flex gap-4 items-start"
       >
-        <div className="w-10 h-10 rounded-full bg-amber-100 text-amber-600 flex items-center justify-center shrink-0">
-          ⚠️
+        <div className="w-10 h-10 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
+          ✨
         </div>
         <div className="text-xs text-gray-600 space-y-1">
-          <strong className="text-amber-800 font-space block">Biosafety & Pathogen Containment Standards:</strong>
-          Our research on live plant fungal pathogens (Colletotrichum complexes) is performed strictly under Biosafety Level 1 (BSL-1) regulations within the Department of Botany containment chambers. All culturing and autoclave waste handling procedures comply with national agricultural board directives.
+          <strong className="text-emerald-800 font-space block">Translational focus:</strong>
+          Research is directed toward clinically meaningful endpoints, including early diagnosis of cardiac risk, mechanistic insight into vascular inflammation, and precision-medicine biomarker strategies for children and adults across metabolic and cardiovascular disorders.
         </div>
       </motion.section>
 

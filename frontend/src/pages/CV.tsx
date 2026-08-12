@@ -74,15 +74,15 @@ export const CV: React.FC = () => {
             <div className="space-y-1.5 text-xs font-mono text-gray-600 md:text-right shrink-0">
               <div className="flex items-center md:justify-end gap-2">
                 <MapPin size={12} className="text-[#5C9B27]" />
-                <span>Room 204, Department of Botany</span>
+                <span>Gujarat Biotechnology University, Gandhinagar</span>
               </div>
               <div className="flex items-center md:justify-end gap-2">
                 <Mail size={12} className="text-[#5C9B27]" />
-                <span>sandipan.guha@botany-univ.edu</span>
+                <span>surya.ramachandran@gbu.edu.in</span>
               </div>
               <div className="flex items-center md:justify-end gap-2">
                 <Phone size={12} className="text-[#5C9B27]" />
-                <span>+91-33-2582-8750 (Ext: 412)</span>
+                <span>+91 79-69014-911 (PA to DG)</span>
               </div>
             </div>
           </div>
@@ -90,7 +90,7 @@ export const CV: React.FC = () => {
           <div className="pt-2">
             <h4 className="text-[10px] font-mono text-gray-400 uppercase tracking-widest font-bold">Research Overview</h4>
             <p className="text-xs text-gray-600 leading-relaxed font-sans mt-1">
-              {profileBio} Specializes in mycological systematics, qPCR profiling, appressorium cellular mechanics, and loop-mediated isothermal amplification (LAMP) diagnostic kit engineering for post-harvest agricultural protection.
+              {profileBio} Her research integrates biomarker discovery, translational cardiovascular biology, and precision health strategies for disease risk prediction and early intervention.
             </p>
           </div>
         </header>
@@ -104,26 +104,24 @@ export const CV: React.FC = () => {
           <div className="space-y-4 text-xs font-sans">
             <div>
               <div className="flex justify-between items-baseline font-bold text-gray-800">
-                <span>Doctor of Philosophy (Ph.D.) in Botany</span>
-                <span className="font-mono text-[11px] font-normal text-gray-500">2018</span>
+                <span>Bachelor’s Degree in Botany</span>
+                <span className="font-mono text-[11px] font-normal text-gray-500">1996</span>
               </div>
-              <div className="text-gray-500">University of Calcutta, India</div>
-              <div className="text-[11px] text-gray-600 mt-0.5 italic">Thesis title: "Studies on species complex dynamics and diagnostics of Colletotrichum species on tropical crops"</div>
+              <div className="text-gray-500">University of Kerala</div>
             </div>
             <div>
               <div className="flex justify-between items-baseline font-bold text-gray-800">
-                <span>Master of Science (M.Sc.) in Botany (First Class)</span>
-                <span className="font-mono text-[11px] font-normal text-gray-500">2013</span>
+                <span>Master’s Degree in Microbiology</span>
+                <span className="font-mono text-[11px] font-normal text-gray-500">1998</span>
               </div>
-              <div className="text-gray-500">Bose Institute & University of Calcutta</div>
-              <div className="text-[11px] text-gray-600 mt-0.5">Specialization: Mycology & Plant Pathology</div>
+              <div className="text-gray-500">Manonmaniam Sundaranar University</div>
             </div>
             <div>
               <div className="flex justify-between items-baseline font-bold text-gray-800">
-                <span>Bachelor of Science (B.Sc.) in Botany (Honours)</span>
-                <span className="font-mono text-[11px] font-normal text-gray-500">2011</span>
+                <span>Doctoral Degree in Tumor Biology</span>
+                <span className="font-mono text-[11px] font-normal text-gray-500">2009</span>
               </div>
-              <div className="text-gray-500">Presidency College, Kolkata</div>
+              <div className="text-gray-500">Mahatma Gandhi University / Regional Cancer Centre</div>
             </div>
           </div>
         </section>
@@ -137,23 +135,23 @@ export const CV: React.FC = () => {
           <div className="space-y-4 text-xs font-sans">
             <div>
               <div className="flex justify-between items-baseline font-bold text-gray-800">
-                <span>Assistant Professor</span>
-                <span className="font-mono text-[11px] font-normal text-gray-500">2020 – Present</span>
+                <span>Associate Professor</span>
+                <span className="font-mono text-[11px] font-normal text-gray-500">2022 – Present</span>
               </div>
-              <div className="text-gray-500">Department of Botany, University of Calcutta</div>
+              <div className="text-gray-500">Gujarat Biotechnology University</div>
               <ul className="list-inside list-disc text-[11px] text-gray-600 mt-1 space-y-0.5">
-                <li>Lead investigator for the Molecular Diagnostics & Plant Pathology lab cluster.</li>
-                <li>Taught undergraduate Mycology modules and postgraduate Molecular Diagnostics courses.</li>
+                <li>Leads translational cardiovascular and metabolic disease research.</li>
+                <li>Mentors doctoral scholars in precision medicine and biomarker discovery.</li>
               </ul>
             </div>
             <div>
               <div className="flex justify-between items-baseline font-bold text-gray-800">
-                <span>Postdoctoral Fellow</span>
-                <span className="font-mono text-[11px] font-normal text-gray-500">2018 – 2020</span>
+                <span>Program Scientist</span>
+                <span className="font-mono text-[11px] font-normal text-gray-500">2012 – 2022</span>
               </div>
-              <div className="text-gray-500">National Institute of Plant Genome Research (NIPGR), New Delhi</div>
+              <div className="text-gray-500">Rajiv Gandhi Centre for Biotechnology</div>
               <ul className="list-inside list-disc text-[11px] text-gray-600 mt-1 space-y-0.5">
-                <li>Analyzed transcriptomics databases of fungal defense responses in legumes.</li>
+                <li>Focused on cardiovascular diseases, diabetes biology, and high-throughput biomarker research.</li>
               </ul>
             </div>
           </div>
@@ -210,27 +208,27 @@ export const CV: React.FC = () => {
               whileHover={{ y: -2 }}
               className="p-3.5 bg-gray-50 rounded-xl border border-gray-100 space-y-1 transition-all"
             >
-              <strong className="text-gray-800 font-space block text-[11px] uppercase tracking-wider">Molecular Assays</strong>
+              <strong className="text-gray-800 font-space block text-[11px] uppercase tracking-wider">Molecular Biology</strong>
               <div className="text-gray-600 text-[11px] leading-relaxed">
-                Primer design, qPCR mastermix configuration, Loop-mediated isothermal amplification (LAMP) kinetics, sequencing library prep.
+                Gene expression analysis, disease biomarker discovery, mechanistic signaling studies, and translational molecular diagnostics.
               </div>
             </motion.div>
             <motion.div 
               whileHover={{ y: -2 }}
               className="p-3.5 bg-gray-50 rounded-xl border border-gray-100 space-y-1 transition-all"
             >
-              <strong className="text-gray-800 font-space block text-[11px] uppercase tracking-wider">Microbiology & Mycology</strong>
+              <strong className="text-gray-800 font-space block text-[11px] uppercase tracking-wider">Cardiometabolic Research</strong>
               <div className="text-gray-600 text-[11px] leading-relaxed">
-                Fungal spore isolation, appressorium formation kinetics, confocal laser microscopy, pathotype screening, sterile cultures.
+                Atherosclerosis, diabetes-linked vascular injury, maternal hypercholesterolemia, and fetal programming in cardiovascular disease.
               </div>
             </motion.div>
             <motion.div 
               whileHover={{ y: -2 }}
               className="p-3.5 bg-gray-50 rounded-xl border border-gray-100 space-y-1 transition-all"
             >
-              <strong className="text-gray-800 font-space block text-[11px] uppercase tracking-wider">Bioinformatics</strong>
+              <strong className="text-gray-800 font-space block text-[11px] uppercase tracking-wider">Omics & Data Science</strong>
               <div className="text-gray-600 text-[11px] leading-relaxed">
-                Phylogenetic tree alignment, whole genome alignments, translation elongation factor (TEF-1a) mapping, ITS database matching.
+                Methylome sequencing, single-cell RNA sequencing, spatial transcriptomics, and cardiac electrophysiology analysis for precision medicine.
               </div>
             </motion.div>
           </div>

@@ -21,14 +21,14 @@ const MainAppContent: React.FC = () => {
   // Update Page Metadata dynamically for SEO on tab change
   useEffect(() => {
     const formatTitle = (tab: string) => {
-      const base = `${profileName} | Assistant Professor of Botany`;
+      const base = `${profileName} | Associate Professor of Medical Biotechnology`;
       switch (tab) {
-        case 'home': return `${base} - Plant Pathology & Molecular Diagnostics Lab`;
+        case 'home': return `${base} - Translational Cardiovascular Biology Lab`;
         case 'about': return `About | ${base}`;
-        case 'research': return `Research Areas & Plant Diagnostics | ${base}`;
+        case 'research': return `Research Areas & Cardiovascular Biomarkers | ${base}`;
         case 'publications': return `Recent Publications & Bibliography | ${base}`;
-        case 'teaching': return `Courses & Teaching Portfolio | ${base}`;
-        case 'awards': return `Awards & Achievements | ${base}`;
+        case 'teaching': return `Medical Biotechnology Teaching Portfolio | ${base}`;
+        case 'awards': return `Awards & Recognitions | ${base}`;
         case 'cv': return `Academic CV & Profile | ${base}`;
         case 'contact': return `Contact & Collaboration Proposals | ${base}`;
         case 'admin': return `CMS Admin Registry | ${base}`;
@@ -45,7 +45,7 @@ const MainAppContent: React.FC = () => {
       metaDesc.setAttribute('name', 'description');
       document.head.appendChild(metaDesc);
     }
-    metaDesc.setAttribute('content', `Academic portfolio of Dr. Sandipan Guha, Department of Botany. Focuses on plant pathogen diagnostics, Colletotrichum anthracnose disease, molecular qPCR, and LAMP assay engineering.`);
+    metaDesc.setAttribute('content', `Academic portfolio of Dr. Surya Ramachandran, Associate Professor of Medical Biotechnology at Gujarat Biotechnology University. Focuses on cardiovascular disease biology, biomarker discovery, diabetes-linked vascular risk, and translational precision medicine.`);
   }, [activeTab, profileName]);
 
   const renderActiveScreen = () => {
@@ -98,7 +98,7 @@ const MainAppContent: React.FC = () => {
             </div>
             <div className="text-left">
               <span className="font-space font-extrabold text-white text-lg tracking-wider block">{profileName}</span>
-              <span className="text-[9px] text-[#A3E635] font-mono tracking-widest uppercase block -mt-1">{profileRole} (Botany)</span>
+              <span className="text-[9px] text-[#A3E635] font-mono tracking-widest uppercase block -mt-1">{profileRole} (Medical Biotechnology)</span>
             </div>
           </div>
 
@@ -206,7 +206,7 @@ const MainAppContent: React.FC = () => {
           <div className="flex items-center gap-2">
             <Cpu className="text-[#5C9B27]" size={16} />
             <span className="text-[11px] font-mono text-gray-500">
-              © 2026 DR. SANDIPAN GUHA LAB • DEPT. OF BOTANY • MOLECULAR DIAGNOSTICS GROUP
+              © 2026 DR. SURYA RAMACHANDRAN LAB • GUJARAT BIOTECHNOLOGY UNIVERSITY • CARDIOVASCULAR BIOLOGY GROUP
             </span>
           </div>
 

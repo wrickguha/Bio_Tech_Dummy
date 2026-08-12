@@ -43,7 +43,7 @@ export const Teaching: React.FC = () => {
           Teaching Portfolio & Courses
         </h1>
         <p className="text-gray-600 text-sm leading-relaxed max-w-4xl font-sans">
-          Welcome to the botany academic registry. Below you will find the active curriculum modules taught by Dr. Sandipan Guha at both undergraduate and postgraduate levels, along with downloadable resources, lab manuals, and weekly consultation schedules.
+          Below are the teaching modules and academic mentoring activities led by Dr. Surya Ramachandran across biomedical science and medical biotechnology. The portfolio reflects a commitment to training future researchers in molecular medicine, disease mechanisms, and translational health research.
         </p>
       </motion.section>
 
@@ -173,7 +173,7 @@ export const Teaching: React.FC = () => {
             <div className="space-y-3">
               <h4 className="font-space font-bold text-base text-[#061C33]">Weekly Student Hours</h4>
               <p className="text-xs text-gray-600 leading-relaxed font-sans">
-                Dr. Guha is available for research mentoring, academic course queries, and thesis advising.
+                Dr. Ramachandran is available for research mentoring, academic course queries, and thesis advising in cardiovascular and translational biotechnology.
               </p>
 
               <div className="space-y-2.5 pt-2 text-xs font-mono text-gray-700">
@@ -190,7 +190,7 @@ export const Teaching: React.FC = () => {
                     Location
                   </span>
                   <span className="font-sans text-gray-600 text-xs">
-                    Department of Botany, Room 204 (Staff Quarters Block)
+                    Gujarat Biotechnology University, Gandhinagar
                   </span>
                 </div>
               </div>

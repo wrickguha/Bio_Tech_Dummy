@@ -7,15 +7,17 @@ export const About: React.FC = () => {
   const { profileBio, scientists } = useApp();
 
   const education = [
-    { degree: 'Ph.D. in Botany (Mycology & Plant Pathology)', institute: 'University of Calcutta', year: '2018' },
-    { degree: 'M.Sc. in Botany (First Class)', institute: 'Bose Institute & University of Calcutta', year: '2013' },
-    { degree: 'B.Sc. in Botany (Honours)', institute: 'Presidency College, Kolkata', year: '2011' }
+    { degree: 'Bachelor’s Degree in Botany', institute: 'University of Kerala', year: '1996' },
+    { degree: 'Master’s Degree in Microbiology', institute: 'Manonmaniam Sundaranar University', year: '1998' },
+    { degree: 'Doctoral Degree in Tumor Biology', institute: 'Mahatma Gandhi University / Regional Cancer Centre', year: '2009' },
+    { degree: 'Post-doctoral Fellowship in Cardiovascular Diseases and Diabetes Biology', institute: 'Department of Biotechnology, Rajiv Gandhi Centre for Biotechnology', year: '2009–2012' }
   ];
 
   const positions = [
-    { role: 'Assistant Professor', dept: 'Department of Botany', period: '2020 - Present' },
-    { role: 'Postdoctoral Fellow', dept: 'National Institute of Plant Genome Research (NIPGR)', period: '2018 - 2020' },
-    { role: 'CSIR Junior/Senior Research Fellow', dept: 'Department of Botany, University of Calcutta', period: '2013 - 2018' }
+    { role: 'Associate Professor', dept: 'Gujarat Biotechnology University', period: '2022 – Present' },
+    { role: 'Program Scientist', dept: 'Rajiv Gandhi Centre for Biotechnology', period: '2012 – 2022' },
+    { role: 'Visiting Scientist', dept: 'Oklahoma Medical Research Foundation (OMRF)', period: '2012' },
+    { role: 'Postdoctoral Fellow', dept: 'Department of Biotechnology, RGCB', period: '2009 – 2012' }
   ];
 
   const containerVariants = {
@@ -45,7 +47,7 @@ export const About: React.FC = () => {
       <motion.section variants={itemVariants} className="academic-card rounded-2xl p-6 md:p-8 bg-white space-y-6">
         <h2 className="text-2xl font-bold font-space text-[#061C33] border-b border-[#E2E8F0] pb-2">Biography</h2>
         <p className="text-gray-600 text-sm leading-relaxed max-w-5xl font-sans">
-          {profileBio} My research centers on identifying fungal molecular markers, structural genomics of Colletotrichum species causing fruit decay, and developing visual colorimetric reagents for loop-mediated isothermal amplification (LAMP) detection of crop diseases directly on active farmlands.
+          {profileBio} Her current work spans cyclophilin A as a cardiovascular biomarker, maternal hypercholesterolemia and fetal programming, paediatric hypertrophic cardiomyopathy, heart failure with preserved ejection fraction, and unstable plaque biology using methylome sequencing, single-cell RNA sequencing, spatial transcriptomics, and electrophysiology approaches.
         </p>
       </motion.section>
 
@@ -132,7 +134,7 @@ export const About: React.FC = () => {
 
               <div className="pt-3 border-t border-gray-100 mt-4 flex items-center gap-2">
                 <MapPin size={12} className="text-gray-400" />
-                <span className="text-[10px] text-gray-500 font-mono">Department of Botany, Room 204</span>
+                <span className="text-[10px] text-gray-500 font-mono">Gujarat Biotechnology University, Gandhinagar</span>
               </div>
             </motion.div>
           ))}

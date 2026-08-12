@@ -46,7 +46,7 @@ export const Contact: React.FC = () => {
           Collaborate & Connect
         </h1>
         <p className="text-gray-600 text-sm leading-relaxed max-w-4xl font-sans">
-          Request academic research partnerships, ask about student openings (SRF/Ph.D.), schedule consulting sessions, or contact our Botany department team regarding Colletotrichum pathogen isolates.
+          Request academic collaborations, discuss student and Ph.D. opportunities, or contact the research team for cardiovascular biomarker, diabetes, and translational medicine projects.
         </p>
       </motion.section>
 
@@ -65,7 +65,7 @@ export const Contact: React.FC = () => {
               <Sparkles className="text-[#5C9B27]" size={18} />
               Inquiry / Collaboration Form
             </h3>
-            <p className="text-xs text-gray-500 mb-6">Submit crop sample diagnostics requests or research partnership inquiries directly to our Botany Lab.</p>
+            <p className="text-xs text-gray-500 mb-6">Submit research partnership inquiries, funding discussions, or academic collaboration requests directly to the lab.</p>
 
             {submitted ? (
               <div className="text-center py-10 space-y-4 bg-[#F8FAF9] rounded-2xl border border-[#C5E1A5]/50 p-5">
@@ -178,9 +178,9 @@ export const Contact: React.FC = () => {
               <div className="flex items-start gap-3">
                 <MapPin size={16} className="text-[#5C9B27] shrink-0" />
                 <div>
-                  <div className="font-bold text-[#061C33] font-space text-sm">PLANT PATHOLOGY LAB</div>
-                  <div>Room 204, Department of Botany</div>
-                  <div>University of Calcutta, Kolkata, WB, India</div>
+                  <div className="font-bold text-[#061C33] font-space text-sm">TRANSLATIONAL CARDIOVASCULAR BIOLOGY LAB</div>
+                  <div>Gujarat Biotechnology University</div>
+                  <div>Gandhinagar, Gujarat, India</div>
                 </div>
               </div>
 
@@ -191,7 +191,7 @@ export const Contact: React.FC = () => {
 
               <div className="flex items-center gap-3">
                 <Mail size={16} className="text-[#5C9B27] shrink-0" />
-                <div>sandipan.guha@botany-univ.edu</div>
+                <div>surya.ramachandran@gbu.edu.in</div>
               </div>
             </div>
 
@@ -199,7 +199,7 @@ export const Contact: React.FC = () => {
             <div className="border border-gray-150 rounded-xl p-4 bg-[#F8FAF9] text-xs text-gray-500 leading-relaxed relative overflow-hidden">
               <div className="absolute top-0 right-0 w-24 h-24 bg-gradient-to-br from-[#5C9B27]/10 to-transparent rounded-full filter blur-xl" />
               <strong className="text-[#061C33] font-space block mb-1">Visitor Notice:</strong>
-              The laboratory is located on the second floor of the main Science Block (Botany Wing). Official visitors should report to the Departmental Office first to acquire security badges.
+              The laboratory is based at Gujarat Biotechnology University, Gandhinagar. Official visitors may coordinate access through the university administration and the faculty office before lab visits.
             </div>
           </div>
 

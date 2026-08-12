@@ -2,7 +2,7 @@ import React from 'react';
 import { useApp } from '../store/store';
 import { 
   FileText, Award, Calendar, BookOpen, Mail, ExternalLink, 
-  ChevronRight, Download, Activity, Globe, Sprout, Cpu 
+  ChevronRight, Download, Activity, Globe, Cpu, HeartPulse 
 } from 'lucide-react';
 import { motion } from 'framer-motion';
 import DNAHelix from '../components/visual/DNAHelix';
@@ -33,11 +33,11 @@ export const Home: React.FC = () => {
           className="w-40 h-40 md:w-48 md:h-48 rounded-full overflow-hidden shrink-0 border-4 border-[#E2E8F0] shadow-md relative bg-[#F1F8E9] flex items-center justify-center cursor-pointer"
         >
           <img 
-            src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&q=80&w=400" 
+            src="https://gbu.edu.in/wp-content/uploads/2025/06/Dr.-surya-scaled-Copy-1024x731.jpg" 
             alt={profileName} 
             className="w-full h-full object-cover filter saturate-75 contrast-110"
             onError={(e) => {
-              e.currentTarget.src = "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=400";
+              e.currentTarget.src = "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=400";
             }}
           />
         </motion.div>
@@ -60,37 +60,37 @@ export const Home: React.FC = () => {
           <div className="flex flex-wrap gap-2.5 pt-2">
             <motion.a 
               whileHover={{ y: -2, borderColor: '#5C9B27', color: '#5C9B27' }}
-              href="https://scholar.google.com" 
+              href="https://vidwan.inflibnet.ac.in/profile/338096" 
               target="_blank" 
               rel="noreferrer" 
               className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg border border-[#E2E8F0] bg-[#F8FAF9] text-xs font-mono text-gray-700 transition-all"
             >
               <span className="w-2 h-2 rounded-full bg-blue-500" />
-              Google Scholar
+              Vidwan
             </motion.a>
             <motion.a 
               whileHover={{ y: -2, borderColor: '#5C9B27', color: '#5C9B27' }}
-              href="https://orcid.org" 
+              href="https://www.linkedin.com/feed/" 
               target="_blank" 
               rel="noreferrer" 
               className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg border border-[#E2E8F0] bg-[#F8FAF9] text-xs font-mono text-gray-700 transition-all"
             >
               <span className="w-2 h-2 rounded-full bg-green-500" />
-              ORCID
+              LinkedIn
             </motion.a>
             <motion.a 
               whileHover={{ y: -2, borderColor: '#5C9B27', color: '#5C9B27' }}
-              href="https://researchgate.net" 
+              href="https://gbu.edu.in/faculties/dr-surya-ramachandran/" 
               target="_blank" 
               rel="noreferrer" 
               className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg border border-[#E2E8F0] bg-[#F8FAF9] text-xs font-mono text-gray-700 transition-all"
             >
               <span className="w-2 h-2 rounded-full bg-teal-500" />
-              ResearchGate
+              GBU Faculty
             </motion.a>
             <motion.a 
               whileHover={{ y: -2, borderColor: '#5C9B27', color: '#5C9B27' }}
-              href="mailto:sandipan.guha@botany-univ.edu" 
+              href="mailto:surya.ramachandran@gbu.edu.in" 
               className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg border border-[#E2E8F0] bg-[#F8FAF9] text-xs font-mono text-gray-700 transition-all"
             >
               <Mail size={12} className="text-gray-500" />
@@ -118,9 +118,9 @@ export const Home: React.FC = () => {
             className="space-y-2.5 flex flex-col items-center p-2 rounded-xl hover:bg-[#F8FAF9] transition-all cursor-pointer"
           >
             <div className="w-12 h-12 rounded-full bg-[#E8F5E9] text-[#4D831F] flex items-center justify-center shadow-inner">
-              <Sprout size={22} />
+              <HeartPulse size={22} />
             </div>
-            <span className="text-xs font-bold font-space text-[#1E293B]">Plant Pathology</span>
+            <span className="text-xs font-bold font-space text-[#1E293B]">Cardiovascular Biology</span>
           </motion.div>
 
           <motion.div 
@@ -130,7 +130,7 @@ export const Home: React.FC = () => {
             <div className="w-12 h-12 rounded-full bg-[#E1F5FE] text-blue-600 flex items-center justify-center shadow-inner">
               <Activity size={22} />
             </div>
-            <span className="text-xs font-bold font-space text-[#1E293B]">Molecular Diagnostics</span>
+            <span className="text-xs font-bold font-space text-[#1E293B]">Biomarker Discovery</span>
           </motion.div>
 
           <motion.div 
@@ -140,7 +140,7 @@ export const Home: React.FC = () => {
             <div className="w-12 h-12 rounded-full bg-[#F3E5F5] text-purple-600 flex items-center justify-center shadow-inner">
               <Globe size={22} />
             </div>
-            <span className="text-xs font-bold font-space text-[#1E293B]">Fungal Diversity</span>
+            <span className="text-xs font-bold font-space text-[#1E293B]">Diabetes & Vascular Risk</span>
           </motion.div>
 
           <motion.div 
@@ -150,7 +150,7 @@ export const Home: React.FC = () => {
             <div className="w-12 h-12 rounded-full bg-[#FFF3E0] text-amber-600 flex items-center justify-center shadow-inner">
               <Cpu size={22} />
             </div>
-            <span className="text-xs font-bold font-space text-[#1E293B]">LAMP Technology</span>
+            <span className="text-xs font-bold font-space text-[#1E293B]">Single-Cell Omics</span>
           </motion.div>
 
           <motion.div 
@@ -160,7 +160,7 @@ export const Home: React.FC = () => {
             <div className="w-12 h-12 rounded-full bg-[#FFEBEE] text-red-600 flex items-center justify-center shadow-inner">
               <FileText size={22} />
             </div>
-            <span className="text-xs font-bold font-space text-[#1E293B]">Disease Management</span>
+            <span className="text-xs font-bold font-space text-[#1E293B]">Maternal Health & Fetal Programming</span>
           </motion.div>
 
         </div>

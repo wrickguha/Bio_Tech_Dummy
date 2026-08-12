@@ -56,7 +56,7 @@ export const Awards: React.FC = () => {
           Awards, Grants & Milestones
         </h1>
         <p className="text-gray-600 text-sm leading-relaxed max-w-4xl font-sans">
-          Overview of research grants, corporate fellowships, and national academic awards conferred upon Dr. Sandipan Guha and the Plant Pathology Research Group. These grants fund our diagnostic validation studies and support junior scholars.
+          Overview of research awards, fellowships, and honorary roles earned by Dr. Surya Ramachandran in cardiovascular science and translational biomedical research. These recognitions reflect sustained contributions to disease biology, faculty leadership, and national health innovation.
         </p>
       </motion.section>
 
