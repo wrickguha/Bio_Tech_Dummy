@@ -43,7 +43,7 @@ export const Teaching: React.FC = () => {
           Teaching Portfolio & Courses
         </h1>
         <p className="text-gray-600 text-sm leading-relaxed max-w-4xl font-sans">
-          Below are the teaching modules and academic mentoring activities led by Dr. Pratik Guha across biomedical science and medical biotechnology. The portfolio reflects a commitment to training future researchers in molecular medicine, disease mechanisms, and translational health research.
+          Below are the teaching modules and academic mentoring activities led by Dr. Surya Ramachandran across biomedical science and medical biotechnology. The portfolio reflects a commitment to training future researchers in molecular medicine, disease mechanisms, and translational health research.
         </p>
       </motion.section>
 
