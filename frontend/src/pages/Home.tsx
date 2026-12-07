@@ -33,12 +33,9 @@ export const Home: React.FC = () => {
           className="w-40 h-40 md:w-48 md:h-48 rounded-full overflow-hidden shrink-0 border-4 border-[#E2E8F0] shadow-md relative bg-[#F1F8E9] flex items-center justify-center cursor-pointer"
         >
           <img 
-            src="https://gbu.edu.in/wp-content/uploads/2025/06/Dr.-surya-scaled-Copy-1024x731.jpg" 
+            src="/profile.jpg"
             alt={profileName} 
             className="w-full h-full object-cover filter saturate-75 contrast-110"
-            onError={(e) => {
-              e.currentTarget.src = "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=400";
-            }}
           />
         </motion.div>
 
