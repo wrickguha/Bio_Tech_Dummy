@@ -43,7 +43,7 @@ export const translations: Record<Language, Record<string, string>> = {
     gallery_header: 'Microscopy & Field Gallery',
     team_header: 'Meet Our Lab Team',
     careers_header: 'Academic Positions Openings',
-    contact_header: 'Contact Dr. Surya Ramachandran'
+    contact_header: 'Contact Dr. Pratik Guha'
   },
   hi: {
     nav_home: 'होम',
@@ -175,7 +175,7 @@ export const translations: Record<Language, Record<string, string>> = {
     gallery_header: 'Mikroskopie & Feldgalerie',
     team_header: 'Unser Labor-Team',
     careers_header: 'Offene akademische Stellen',
-    contact_header: 'Kontakt Dr. Surya Ramachandran'
+    contact_header: 'Kontakt Dr. Pratik Guha'
   },
   fr: {
     nav_home: 'Accueil',
@@ -208,7 +208,7 @@ export const translations: Record<Language, Record<string, string>> = {
     gallery_header: 'Galerie de microscopie et terrain',
     team_header: 'Notre Équipe',
     careers_header: 'Postes Académiques Ouverts',
-    contact_header: 'Contacter Dr. Surya Ramachandran'
+    contact_header: 'Contacter Dr. Pratik Guha'
   },
   es: {
     nav_home: 'Inicio',
@@ -241,7 +241,7 @@ export const translations: Record<Language, Record<string, string>> = {
     gallery_header: 'Galería de microscopía y campo',
     team_header: 'Nuestro Equipo',
     careers_header: 'Plazas Académicas Vacantes',
-    contact_header: 'Contactar al Dr. Surya Ramachandran'
+    contact_header: 'Contactar al Dr. Pratik Guha'
   },
   zh: {
     nav_home: '首页',

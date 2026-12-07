@@ -117,10 +117,10 @@ const defaultPublications: Publication[] = [
 const defaultScientists: Scientist[] = [
   {
     id: 'sci-1',
-    name: 'Dr. Surya Ramachandran',
+    name: 'Dr. Pratik Guha',
     role: 'Associate Professor & Principal Investigator',
     education: 'Ph.D. in Tumor Biology; Postdoctoral Research in Cardiovascular Diseases and Diabetes Biology',
-    bio: 'Dr. Surya Ramachandran is a disease biologist and translational researcher working at the interface of molecular biology, clinical cardiology, and public health. Her work focuses on mechanistic biomarkers and therapeutic targets in vascular disease, diabetes, and maternal cardiometabolic risk.',
+    bio: 'Dr. Pratik Guha is a disease biologist and translational researcher working at the interface of molecular biology, clinical cardiology, and public health. Her work focuses on mechanistic biomarkers and therapeutic targets in vascular disease, diabetes, and maternal cardiometabolic risk.',
     publications: ['Cyclophilin A impairs efferocytosis...', 'Differential expression of lipid metabolic genes...', 'Plasma level of cyclophilin A is increased...'],
     interests: ['Cardiovascular Disease Biology', 'Diabetes & Vascular Risk', 'Single-Cell RNA-Seq', 'Spatial Transcriptomics', 'Maternal Hypercholesterolemia'],
     imageUrl: 'https://gbu.edu.in/wp-content/uploads/2025/06/Dr.-surya-scaled-Copy-1024x731.jpg'
@@ -243,10 +243,10 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   const [activeTab, setActiveTab] = useState<string>('home');
   
   // Profile CMS states
-  const [profileName, setProfileName] = useState('Dr. Surya Ramachandran');
+  const [profileName, setProfileName] = useState('Dr. Pratik Guha');
   const [profileRole, setProfileRole] = useState('Associate Professor');
   const [profileDept] = useState('Gujarat Biotechnology University • Medical Biotechnology');
-  const [profileBio, setProfileBio] = useState('Dr. Surya Ramachandran is a disease biologist and translational researcher committed to cardiovascular science, diabetes-linked vascular risk, maternal health, and precision medicine. Her lab focuses on biomarker discovery and therapeutic targets for cardiac disorders and metabolic disease.');
+  const [profileBio, setProfileBio] = useState('Dr. Pratik Guha is a disease biologist and translational researcher committed to cardiovascular science, diabetes-linked vascular risk, maternal health, and precision medicine. Her lab focuses on biomarker discovery and therapeutic targets for cardiac disorders and metabolic disease.');
 
   const [publications, setPublications] = useState<Publication[]>(defaultPublications);
   const [scientists, setScientists] = useState<Scientist[]>(defaultScientists);
