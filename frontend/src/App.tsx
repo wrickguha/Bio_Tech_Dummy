@@ -45,7 +45,7 @@ const MainAppContent: React.FC = () => {
       metaDesc.setAttribute('name', 'description');
       document.head.appendChild(metaDesc);
     }
-    metaDesc.setAttribute('content', `Academic portfolio of Dr. Surya Ramachandran, Associate Professor of Medical Biotechnology at Gujarat Biotechnology University. Focuses on cardiovascular disease biology, biomarker discovery, diabetes-linked vascular risk, and translational precision medicine.`);
+    metaDesc.setAttribute('content', `Academic portfolio of Dr. Pratik Guha, Associate Professor of Medical Biotechnology at Gujarat Biotechnology University. Focuses on cardiovascular disease biology, biomarker discovery, diabetes-linked vascular risk, and translational precision medicine.`);
   }, [activeTab, profileName]);
 
   const renderActiveScreen = () => {
@@ -206,7 +206,7 @@ const MainAppContent: React.FC = () => {
           <div className="flex items-center gap-2">
             <Cpu className="text-[#5C9B27]" size={16} />
             <span className="text-[11px] font-mono text-gray-500">
-              © 2026 DR. SURYA RAMACHANDRAN LAB • GUJARAT BIOTECHNOLOGY UNIVERSITY • CARDIOVASCULAR BIOLOGY GROUP
+              © 2026 Dr. Pratik Guha LAB • GUJARAT BIOTECHNOLOGY UNIVERSITY • CARDIOVASCULAR BIOLOGY GROUP
             </span>
           </div>
 

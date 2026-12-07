@@ -117,7 +117,7 @@ export const Admin: React.FC = () => {
           Laboratory CMS Panel
         </h1>
         <p className="text-gray-600 text-sm leading-relaxed max-w-4xl font-sans">
-          Manage Dr. Surya Ramachandran's profile details, publications bibliography, and research team directory. Modifications are saved to LocalStorage to mock persistent updates.
+          Manage Dr. Pratik Guha's profile details, publications bibliography, and research team directory. Modifications are saved to LocalStorage to mock persistent updates.
         </p>
       </section>
 
